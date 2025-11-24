@@ -1,0 +1,23 @@
+header {
+  background-color: #f8f9fa;
+  padding: 20px;
+  text-align: center;
+  font-size: 24px;
+  font-weight: bold;
+}
+
+p {
+  font-size: 16px;
+  line-height: 1.5;
+  color: #333333;
+}
+
+/* Smaller image class for the Gemini figure */
+.small-figure-gemini {
+  width: 350px; /* adjust to desired smaller size */
+  max-width: 100%;
+  height: auto; /* preserve aspect ratio */
+  display: block;
+  margin: 1em auto; /* center horizontally */
+  
+}
